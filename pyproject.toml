@@ -17,6 +17,7 @@ dependencies = [
     "tfrecord>=1.14.6",
     "laspy>=2.7.0",
     "pool",
+    "lazrs>=0.9.0",
 ]
 
 [dependency-groups]

@@ -1,5 +1,6 @@
 from .dales import DALES as DALES
 from .faust import FAUSTRemeshed as FAUSTRemeshed
+from .fractal import FRACTAL as FRACTAL
 from .kitti import SemanticKITTI as SemanticKITTI
 from .modelnet import ModelNet40 as ModelNet40
 from .modelnetc import ModelNetC as ModelNetC
